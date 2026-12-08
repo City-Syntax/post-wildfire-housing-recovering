@@ -1,0 +1,26 @@
+[
+  [
+    "Adjustment framework",
+    "Non-renewal measure",
+    "Buildings",
+    "Fire events",
+    "OR (95% CI)",
+    "P"
+  ],
+  [
+    "Table 1 covariates + fire-event fixed effects",
+    "Insurer-initiated",
+    "3,469",
+    "15",
+    "0.560 (0.373–0.840)",
+    "0.008"
+  ],
+  [
+    "Table 1 covariates + fire-event fixed effects, both initiators entered jointly",
+    "Insurer-initiated",
+    "3,469",
+    "15",
+    "0.553 (0.364–0.840)",
+    "0.009"
+  ]
+]

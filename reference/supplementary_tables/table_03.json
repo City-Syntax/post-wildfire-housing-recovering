@@ -1,0 +1,23 @@
+[
+  [
+    "Specification",
+    "β",
+    "95% CI",
+    "P",
+    "n"
+  ],
+  [
+    "Full model: seven demographic and structural controls",
+    "+1.37",
+    "(+0.80, +1.94)",
+    "< 0.001",
+    "3,746"
+  ],
+  [
+    "Parsimonious: structural controls only (assessed value, MTBS severity)",
+    "+0.65",
+    "(-0.06, +1.36)",
+    "0.072",
+    "3,746"
+  ]
+]

@@ -1,0 +1,65 @@
+[
+  [
+    "Sample",
+    "Actual-time term",
+    "n",
+    "G",
+    "OR",
+    "95% CI",
+    "P"
+  ],
+  [
+    "All classifiable buildings",
+    "Not added",
+    "3,764",
+    "33",
+    "3.88",
+    "2.19–6.90",
+    "<0.001"
+  ],
+  [
+    "All classifiable buildings",
+    "Cubic spline",
+    "3,764",
+    "33",
+    "2.42",
+    "1.31–4.44",
+    "0.006"
+  ],
+  [
+    "Single-family only",
+    "Not added",
+    "3,543",
+    "29",
+    "3.39",
+    "1.90–6.04",
+    "<0.001"
+  ],
+  [
+    "Single-family only",
+    "Cubic spline",
+    "3,543",
+    "29",
+    "2.11",
+    "1.15–3.87",
+    "0.018"
+  ],
+  [
+    "Mobile and motor homes excluded",
+    "Not added",
+    "3,575",
+    "29",
+    "3.61",
+    "2.07–6.31",
+    "<0.001"
+  ],
+  [
+    "Mobile and motor homes excluded",
+    "Cubic spline",
+    "3,575",
+    "29",
+    "2.26",
+    "1.26–4.05",
+    "0.008"
+  ]
+]
